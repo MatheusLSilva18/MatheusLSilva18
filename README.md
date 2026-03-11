@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou Matheus</h1>
 
 <p align="center">
-💻 Desenvolvedor Júnior | 🚀 Apaixonado por Tecnologia | 📚 Aprendizado Contínuo
+💻 Desenvolvedor Júnior | 📚 Aprendizado Contínuo | 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 </p>
 
 ---
